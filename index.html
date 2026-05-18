@@ -1,29 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>[insert handle]</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Mono:ital@0;1&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Mono:ital@0;1&display=swap"
+    rel="stylesheet">
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:      #0d0c09;
-      --bg1:     #141310;
-      --bg2:     #1c1a14;
-      --border:  rgba(210, 195, 155, 0.07);
-      --borderh: rgba(210, 195, 155, 0.15);
-      --tx:      #ddd7c8;
-      --tx2:     #847e72;
-      --tx3:     #484540;
-      --gold:    #c9a96e;
-      --gold-d:  rgba(201, 169, 110, 0.10);
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
-    html { background: var(--bg); }
+    :root {
+      --bg: #0d0c09;
+      --bg1: #141310;
+      --bg2: #1c1a14;
+      --border: rgba(210, 195, 155, 0.07);
+      --borderh: rgba(210, 195, 155, 0.15);
+      --tx: #ddd7c8;
+      --tx2: #847e72;
+      --tx3: #484540;
+      --gold: #c9a96e;
+      --gold-d: rgba(201, 169, 110, 0.10);
+    }
+
+    html {
+      background: var(--bg);
+    }
 
     body {
       background: var(--bg);
@@ -46,7 +57,7 @@
     .hd {
       margin-bottom: 0.5rem;
       opacity: 0;
-      animation: rise 0.7s cubic-bezier(0.22,1,0.36,1) 0.05s both;
+      animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
     }
 
     .handle {
@@ -81,12 +92,29 @@
       opacity: 0;
     }
 
-    .sec.s1 { animation: rise 0.65s cubic-bezier(0.22,1,0.36,1) 0.12s both; }
-    .sec.s2 { animation: rise 0.65s cubic-bezier(0.22,1,0.36,1) 0.20s both; }
-    .sec.s3 { animation: rise 0.65s cubic-bezier(0.22,1,0.36,1) 0.28s both; }
-    .sec.s4 { animation: rise 0.65s cubic-bezier(0.22,1,0.36,1) 0.36s both; }
-    .sec.s5 { animation: rise 0.65s cubic-bezier(0.22,1,0.36,1) 0.44s both; }
-    .sec.s6 { animation: rise 0.65s cubic-bezier(0.22,1,0.36,1) 0.52s both; }
+    .sec.s1 {
+      animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+    }
+
+    .sec.s2 {
+      animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.20s both;
+    }
+
+    .sec.s3 {
+      animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
+    }
+
+    .sec.s4 {
+      animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both;
+    }
+
+    .sec.s5 {
+      animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both;
+    }
+
+    .sec.s6 {
+      animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.52s both;
+    }
 
     .lbl {
       font-family: 'Space Mono', monospace;
@@ -98,7 +126,11 @@
     }
 
     /* ─── Currently reading ─── */
-    .reading { display: flex; flex-direction: column; gap: 0.6rem; }
+    .reading {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
 
     .r-row {
       display: flex;
@@ -109,7 +141,8 @@
 
     .r-pip {
       display: inline-block;
-      width: 5px; height: 5px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
       background: var(--gold);
       flex-shrink: 0;
@@ -136,17 +169,22 @@
       transition: border-color 0.2s;
     }
 
-    .art-frame:hover { border-color: var(--borderh); }
+    .art-frame:hover {
+      border-color: var(--borderh);
+    }
 
     .art-frame img {
-      width: 100%; height: 100%;
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       display: block;
       opacity: 0;
       transition: opacity 0.5s ease;
     }
 
-    .art-frame img.on { opacity: 1; }
+    .art-frame img.on {
+      opacity: 1;
+    }
 
     .art-ph {
       position: absolute;
@@ -217,159 +255,173 @@
 
     /* ─── Keyframes ─── */
     @keyframes rise {
-      from { opacity: 0; transform: translateY(10px); }
-      to   { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* ─── Responsive ─── */
     @media (max-width: 520px) {
-      .cols { grid-template-columns: 1fr; gap: 2rem; }
-      .albums { gap: 0.85rem; }
+      .cols {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .albums {
+        gap: 0.85rem;
+      }
     }
   </style>
 </head>
+
 <body>
-<div class="wrap">
+  <div class="wrap">
 
-  <header class="hd">
-    <div class="handle">[insert handle]</div>
-    <div class="bio">[insert bio]</div>
-  </header>
+    <header class="hd">
+      <div class="handle">[insert handle]</div>
+      <div class="bio">[insert bio]</div>
+    </header>
 
-  <hr class="rule" style="opacity:0; animation: rise 0.6s ease 0.1s both;">
+    <hr class="rule" style="opacity:0; animation: rise 0.6s ease 0.1s both;">
 
-  <div class="sec s1">
-    <div class="lbl">currently reading</div>
-    <div class="reading">
-      <div class="r-row"><span class="r-pip"></span>The Solar Cycle</div>
-      <div class="r-row"><span class="r-pip"></span>Kubera</div>
-      <div class="r-row"><span class="r-pip"></span>Ravages of Time</div>
-      <div class="r-row"><span class="r-pip"></span>s&amp;sverse</div>
-      <div class="r-row"><span class="r-pip"></span>Umineko: When They Cry</div>
-    </div>
-  </div>
-
-  <div class="sec s2">
-    <div class="lbl">favorite albums</div>
-    <div class="albums">
-      <div class="album">
-        <div class="art-frame" id="af0">
-          <img id="ai0" alt="hypochondriac — brakence"
-               src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/aa/db/1d/aadb1d21-85f1-057a-f308-6f0ac84809dc/196589611031.jpg/600x600bb.jpg"
-               style="opacity:1;">
-          <div class="art-ph" id="ap0" style="display:none"></div>
-        </div>
-        <div class="alb-name">hypochondriac</div>
-        <div class="alb-artist">brakence</div>
-      </div>
-      <div class="album">
-        <div class="art-frame" id="af1">
-          <img id="ai1" alt="C — a picture of her">
-          <div class="art-ph" id="ap1">· · ·</div>
-        </div>
-        <div class="alb-name">C</div>
-        <div class="alb-artist">a picture of her</div>
-      </div>
-      <div class="album">
-        <div class="art-frame" id="af2">
-          <img id="ai2" alt="the book about my idle plot on a vague anxiety — toe">
-          <div class="art-ph" id="ap2">· · ·</div>
-        </div>
-        <div class="alb-name" style="font-size:11px; line-height:1.45">the book about my idle plot on a vague anxiety</div>
-        <div class="alb-artist">toe</div>
+    <div class="sec s1">
+      <div class="lbl">currently reading</div>
+      <div class="reading">
+        <div class="r-row"><span class="r-pip"></span>The Solar Cycle</div>
+        <div class="r-row"><span class="r-pip"></span>Kubera</div>
+        <div class="r-row"><span class="r-pip"></span>singnsongverse</div>
+        <div class="r-row"><span class="r-pip"></span>Umineko: When They Cry</div>
       </div>
     </div>
-  </div>
 
-  <hr class="rule" style="opacity:0; animation: rise 0.6s ease 0.32s both;">
-
-  <div class="sec s3">
-    <div class="lbl">all-time favorites</div>
-    <div class="tags">
-      <span class="tag">The Solar Cycle</span>
-      <span class="tag">Kubera: One Last God</span>
-      <span class="tag">s&amp;sverse</span>
-      <span class="tag">Malazan Book of the Fallen</span>
-      <span class="tag">Disco Elysium</span>
-      <span class="tag">When They Cry</span>
-      <span class="tag">Zaregoto</span>
+    <div class="sec s2">
+      <div class="lbl">favorite albums</div>
+      <div class="albums">
+        <div class="album">
+          <div class="art-frame" id="af0">
+            <img id="ai0" alt="hypochondriac — brakence"
+              src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/aa/db/1d/aadb1d21-85f1-057a-f308-6f0ac84809dc/196589611031.jpg/600x600bb.jpg"
+              style="opacity:1;">
+            <div class="art-ph" id="ap0" style="display:none"></div>
+          </div>
+          <div class="alb-name">hypochondriac</div>
+          <div class="alb-artist">brakence</div>
+        </div>
+        <div class="album">
+          <div class="art-frame" id="af1">
+            <img id="ai1" alt="C — a picture of her">
+            <div class="art-ph" id="ap1">· · ·</div>
+          </div>
+          <div class="alb-name">C</div>
+          <div class="alb-artist">a picture of her</div>
+        </div>
+        <div class="album">
+          <div class="art-frame" id="af2">
+            <img id="ai2" alt="the book about my idle plot on a vague anxiety — toe">
+            <div class="art-ph" id="ap2">· · ·</div>
+          </div>
+          <div class="alb-name" style="font-size:11px; line-height:1.45">the book about my idle plot on a vague anxiety
+          </div>
+          <div class="alb-artist">toe</div>
+        </div>
+      </div>
     </div>
-  </div>
 
-  <div class="sec s4">
-    <div class="lbl">favorite music genres</div>
-    <div class="tags">
-      <span class="tag">math rock</span>
-      <span class="tag">shoegaze</span>
-      <span class="tag">post-hyperpop</span>
-    </div>
-  </div>
+    <hr class="rule" style="opacity:0; animation: rise 0.6s ease 0.32s both;">
 
-  <div class="cols">
-    <div class="sec s5">
-      <div class="lbl">shows &amp; anime</div>
+    <div class="sec s3">
+      <div class="lbl">all-time favorites</div>
       <div class="tags">
-        <span class="tag">Legend of the Galactic Heroes</span>
-        <span class="tag">Steins;Gate</span>
-        <span class="tag">Attack on Titan</span>
-        <span class="tag">Gintama</span>
-        <span class="tag">Monogatari</span>
-        <span class="tag">Clannad</span>
-        <span class="tag">Sonny Boy</span>
-        <span class="tag">Evangelion</span>
-        <span class="tag">Re:Zero</span>
-        <span class="tag">Mushoku Tensei</span>
-      </div>
-    </div>
-    <div class="sec s6">
-      <div class="lbl">games</div>
-      <div class="tags">
+        <span class="tag">The Solar Cycle</span>
+        <span class="tag">Kubera: One Last God</span>
+        <span class="tag">s&amp;sverse</span>
+        <span class="tag">Malazan Book of the Fallen</span>
         <span class="tag">Disco Elysium</span>
-        <span class="tag">Hello Charlotte</span>
-        <span class="tag">Danganronpa</span>
-        <span class="tag">Bloodborne</span>
-        <span class="tag">Elden Ring</span>
-        <span class="tag">Sekiro: Shadows Die Twice</span>
-        <span class="tag">Expedition 33</span>
-        <span class="tag">Steins;Gate</span>
-        <span class="tag">When They Cry Series</span>
-        <span class="tag">Fortnite</span>
+        <span class="tag">When They Cry</span>
+        <span class="tag">Zaregoto</span>
       </div>
     </div>
+
+    <div class="sec s4">
+      <div class="lbl">favorite music genres</div>
+      <div class="tags">
+        <span class="tag">math rock</span>
+        <span class="tag">shoegaze</span>
+        <span class="tag">post-hyperpop</span>
+      </div>
+    </div>
+
+    <div class="cols">
+      <div class="sec s5">
+        <div class="lbl">shows &amp; anime</div>
+        <div class="tags">
+          <span class="tag">Legend of the Galactic Heroes</span>
+          <span class="tag">Steins;Gate</span>
+          <span class="tag">Attack on Titan</span>
+          <span class="tag">Gintama</span>
+          <span class="tag">Monogatari</span>
+          <span class="tag">Clannad</span>
+          <span class="tag">Evangelion</span>
+          <span class="tag">Re:Zero</span>
+          <span class="tag">Mushoku Tensei</span>
+        </div>
+      </div>
+      <div class="sec s6">
+        <div class="lbl">games</div>
+        <div class="tags">
+          <span class="tag">Disco Elysium</span>
+          <span class="tag">Hello Charlotte</span>
+          <span class="tag">Danganronpa</span>
+          <span class="tag">Bloodborne</span>
+          <span class="tag">Elden Ring</span>
+          <span class="tag">Sekiro: Shadows Die Twice</span>
+          <span class="tag">Expedition 33</span>
+          <span class="tag">Steins;Gate</span>
+          <span class="tag">When They Cry Series</span>
+          <span class="tag">Fortnite</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ft" style="opacity:0; animation: rise 0.6s ease 0.6s both;">—</div>
+
   </div>
+  <script>
+    // album 0 (brakence — hypochondriac) is hardcoded above; only fetch 1 & 2
+    const albums = [
+      { artist: "a picture of her", album: "C", n: 1 },
+      { artist: "toe", album: "the book about my idle plot on a vague anxiety", n: 2 },
+    ];
 
-  <div class="ft" style="opacity:0; animation: rise 0.6s ease 0.6s both;">—</div>
+    function loadAlbum({ artist, album, n }) {
+      const q = encodeURIComponent(artist + " " + album);
+      fetch(`https://itunes.apple.com/search?term=${q}&entity=album&limit=10`)
+        .then(r => r.json())
+        .then(d => {
+          const ph = document.getElementById("ap" + n);
+          if (!d.results || !d.results.length) { if (ph) ph.textContent = "—"; return; }
+          const al = artist.toLowerCase(), ab = album.toLowerCase();
+          const match =
+            d.results.find(r => r.artistName.toLowerCase().includes(al) && r.collectionName.toLowerCase().includes(ab)) ||
+            d.results.find(r => r.collectionName.toLowerCase().includes(ab)) ||
+            d.results[0];
+          const url = match.artworkUrl100.replace("100x100bb", "600x600bb");
+          const img = document.getElementById("ai" + n);
+          img.onload = () => { img.classList.add("on"); if (ph) ph.style.display = "none"; };
+          img.onerror = () => { if (ph) ph.textContent = "—"; };
+          img.src = url;
+        })
+        .catch(() => { const ph = document.getElementById("ap" + n); if (ph) ph.textContent = "—"; });
+    }
 
-</div>
-<script>
-  // album 0 (brakence — hypochondriac) is hardcoded above; only fetch 1 & 2
-  const albums = [
-    { artist: "a picture of her", album: "C",                                    n: 1 },
-    { artist: "toe",              album: "the book about my idle plot on a vague anxiety", n: 2 },
-  ];
-
-  function loadAlbum({ artist, album, n }) {
-    const q = encodeURIComponent(artist + " " + album);
-    fetch(`https://itunes.apple.com/search?term=${q}&entity=album&limit=10`)
-      .then(r => r.json())
-      .then(d => {
-        const ph = document.getElementById("ap" + n);
-        if (!d.results || !d.results.length) { if (ph) ph.textContent = "—"; return; }
-        const al = artist.toLowerCase(), ab = album.toLowerCase();
-        const match =
-          d.results.find(r => r.artistName.toLowerCase().includes(al) && r.collectionName.toLowerCase().includes(ab)) ||
-          d.results.find(r => r.collectionName.toLowerCase().includes(ab)) ||
-          d.results[0];
-        const url = match.artworkUrl100.replace("100x100bb", "600x600bb");
-        const img = document.getElementById("ai" + n);
-        img.onload = () => { img.classList.add("on"); if (ph) ph.style.display = "none"; };
-        img.onerror = () => { if (ph) ph.textContent = "—"; };
-        img.src = url;
-      })
-      .catch(() => { const ph = document.getElementById("ap" + n); if (ph) ph.textContent = "—"; });
-  }
-
-  albums.forEach(loadAlbum);
-</script>
+    albums.forEach(loadAlbum);
+  </script>
 </body>
+
 </html>
